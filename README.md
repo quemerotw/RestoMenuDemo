@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🍔 RestoMenuDemo
+#  RestoMenuDemo
 
 **Catálogo gastronómico digital con carrito de compras y pedidos directos por WhatsApp.**
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 📋 Descripción
+## Descripción
 
 **RestoMenuDemo** es una aplicación web ligera y responsiva diseñada para rotiserías, bares y locales gastronómicos que buscan digitalizar su carta sin depender de plataformas con altas comisiones. 
 
@@ -24,17 +24,17 @@ Desarrollada íntegramente con **JavaScript puro (Vanilla JS)**, permite a los c
 
 ---
 
-## ✨ Características Principales
+##  Características Principales
 
-* **📱 Diseño Mobile-First:** Interfaz optimizada para navegar y pedir cómodamente desde el celular.
-* **🗂️ Filtrado por Categorías:** Navegación rápida entre distintas secciones del menú (hamburguesas, pizzas, bebidas, promociones, etc.).
-* **🛒 Carrito Dinámico:** Agregar, quitar o modificar cantidades de productos con cálculo automático de subtotales y total final.
-* **💬 Integración con WhatsApp:** Formateo automático del resumen del pedido (productos, cantidades, total y datos de entrega) listo para enviar con un clic mediante la API de WhatsApp (`wa.me`).
-* **⚡ Cero Dependencias:** Sin frameworks pesados ni tiempos de carga innecesarios; despliegue directo y gratuito en GitHub Pages.
+* ** Diseño Mobile-First:** Interfaz optimizada para navegar y pedir cómodamente desde el celular.
+* ** Filtrado por Categorías:** Navegación rápida entre distintas secciones del menú (hamburguesas, pizzas, bebidas, promociones, etc.).
+* ** Carrito Dinámico:** Agregar, quitar o modificar cantidades de productos con cálculo automático de subtotales y total final.
+* ** Integración con WhatsApp:** Formateo automático del resumen del pedido (productos, cantidades, total y datos de entrega) listo para enviar con un clic mediante la API de WhatsApp (`wa.me`).
+* ** Cero Dependencias:** Sin frameworks pesados ni tiempos de carga innecesarios; despliegue directo y gratuito en GitHub Pages.
 
 ---
 
-## 🛠️ Tecnologías Utilizadas
+##  Tecnologías Utilizadas
 
 * **HTML5:** Estructura semántica del catálogo y modales.
 * **CSS3:** Estilos personalizados, diseño responsivo (Flexbox / Grid) y animaciones fluidas.
@@ -42,8 +42,4 @@ Desarrollada íntegramente con **JavaScript puro (Vanilla JS)**, permite a los c
 
 ---
 
-## 🚀 Instalación y Uso Local
 
-1. **Clonar el repositorio:**
-   ```bash
-   git clone [https://github.com/quemerotw/RestoMenuDemo.git](https://github.com/quemerotw/RestoMenuDemo.git)
